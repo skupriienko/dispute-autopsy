@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dispute-leak-autopsy"
+version = "0.1.0"
+description = "Visa Compelling Evidence 3.0 (CE 3.0) / Stripe / Adyen Chargeback Evidence Assembler & Subscription Revenue-Leak Autopsy Engine."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = []
+authors = [
+    { name = "TOKQOR Systems" }
+]
+keywords = ["visa-ce3", "chargeback", "stripe", "adyen", "revenue-leak", "dunning", "mcp"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+dispute-leak-autopsy = "dispute_leak_autopsy.cli:main"
+dispute-leak-autopsy-mcp = "dispute_leak_autopsy.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
