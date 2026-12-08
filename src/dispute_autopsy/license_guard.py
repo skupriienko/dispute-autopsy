@@ -1,4 +1,4 @@
-"""Offline commercial/community license guard for dispute-leak-autopsy."""
+"""Offline commercial/community license guard for dispute-autopsy."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from typing import Any
 KEY_PREFIX = "DLA-ENT-V1"
 ENV_LICENSE_KEY = "DISPUTE_LEAK_AUTOPSY_LICENSE_KEY"
 ENV_LICENSE_SECRET = "DISPUTE_LEAK_AUTOPSY_HMAC_SECRET"
-DEFAULT_PUBLIC_VERIFY_SECRET = "dispute-leak-autopsy-offline-v1-hmac-key"
+DEFAULT_PUBLIC_VERIFY_SECRET = "dispute-autopsy-offline-v1-hmac-key"
 
 
 @dataclass(frozen=True, slots=True)
@@ -41,7 +41,7 @@ class LicenseStatus:
 
 def default_license_path() -> Path:
     """Return the default user-level license file path."""
-    return Path.home() / ".config" / "dispute-leak-autopsy" / "license.key"
+    return Path.home() / ".config" / "dispute-autopsy" / "license.key"
 
 
 def _b64url_encode(raw: bytes) -> str:

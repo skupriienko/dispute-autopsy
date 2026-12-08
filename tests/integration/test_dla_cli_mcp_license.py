@@ -7,10 +7,10 @@ import io
 import json
 from pathlib import Path
 
-from dispute_leak_autopsy.cli import main as cli_main
-from dispute_leak_autopsy.engine import run_revenue_leak_autopsy
-from dispute_leak_autopsy.license_guard import check_license_status, create_license_key
-from dispute_leak_autopsy.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
+from dispute_autopsy.cli import main as cli_main
+from dispute_autopsy.engine import run_revenue_leak_autopsy
+from dispute_autopsy.license_guard import check_license_status, create_license_key
+from dispute_autopsy.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
 from tests.unit.test_dla_rules import SAMPLE_LEDGER, VALID_CE3_PAYLOAD
 
 

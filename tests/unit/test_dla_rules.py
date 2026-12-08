@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from dispute_leak_autopsy.engine import (
+from dispute_autopsy.engine import (
     assemble_ce3_evidence,
     run_revenue_leak_autopsy,
     verify_autopsy_receipt,

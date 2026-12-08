@@ -1,9 +1,9 @@
 ---
-name: dispute-leak-autopsy
+name: dispute-autopsy
 description: Visa Compelling Evidence 3.0 (CE 3.0) / Stripe / Adyen Chargeback Evidence Assembler and Subscription Revenue-Leak Autopsy Engine.
 ---
 
-# dispute-leak-autopsy
+# dispute-autopsy
 
 Assemble Visa Compelling Evidence 3.0 (CE 3.0) packages for Reason Code 10.4 disputes and run deterministic subscription revenue-leak autopsies (failed dunning, expired cards, involuntary churn, duplicate refunds, tax/FX mismatches) with zero runtime dependencies.
 
@@ -11,16 +11,16 @@ Assemble Visa Compelling Evidence 3.0 (CE 3.0) packages for Reason Code 10.4 dis
 
 ```bash
 # Assemble Visa CE 3.0 evidence bundle from dispute + history JSON
-dispute-leak-autopsy assemble-ce3 dispute.json --format json
+dispute-autopsy assemble-ce3 dispute.json --format json
 
 # Run subscription revenue-leak autopsy
-dispute-leak-autopsy autopsy ledger.json --format json
+dispute-autopsy autopsy ledger.json --format json
 
 # Verify canonical SHA-256 audit receipt
-dispute-leak-autopsy verify-receipt ledger.json <sha256_hex>
+dispute-autopsy verify-receipt ledger.json <sha256_hex>
 
 # Start MCP stdio JSON-RPC 2.0 server (protocol 2026-07-28)
-dispute-leak-autopsy-mcp
+dispute-autopsy-mcp
 ```
 
 ## Deterministic Rules

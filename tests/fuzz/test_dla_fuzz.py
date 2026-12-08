@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from dispute_leak_autopsy.engine import assemble_ce3_evidence, run_revenue_leak_autopsy
-from dispute_leak_autopsy.mcp_server import MAX_PAYLOAD_BYTES, handle_raw_line
+from dispute_autopsy.engine import assemble_ce3_evidence, run_revenue_leak_autopsy
+from dispute_autopsy.mcp_server import MAX_PAYLOAD_BYTES, handle_raw_line
 
 
 def test_fuzz_empty_and_malformed_inputs_never_crash() -> None:

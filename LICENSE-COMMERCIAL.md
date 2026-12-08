@@ -1,8 +1,8 @@
-# Commercial License — dispute-leak-autopsy
+# Commercial License — dispute-autopsy
 
 ## Dual-Licensing Summary
 
-`dispute-leak-autopsy` is available under two licensing models:
+`dispute-autopsy` is available under two licensing models:
 
 1. **Community / Small-Organization Tier (Free)**
    - Available at no charge under the Apache License 2.0 for individuals, open-source projects,
@@ -16,7 +16,7 @@
      without any network call-home or telemetry.
    - Key format: `DLA-ENT-V1.<base64url_payload>.<hmac_sha256_hex>`
    - Set via environment variable `DISPUTE_LEAK_AUTOPSY_LICENSE_KEY` or `--license-key` CLI
-     flag, or stored at `~/.config/dispute-leak-autopsy/license.key`.
+     flag, or stored at `~/.config/dispute-autopsy/license.key`.
 
 ## Offline Verification Guarantees
 

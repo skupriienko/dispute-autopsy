@@ -1,4 +1,4 @@
-"""Data models for dispute-leak-autopsy."""
+"""Data models for dispute-autopsy."""
 
 from __future__ import annotations
 

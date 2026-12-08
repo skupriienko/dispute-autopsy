@@ -5,7 +5,7 @@ from __future__ import annotations
 import datetime as dt
 import random
 
-from dispute_leak_autopsy.engine import assemble_ce3_evidence, run_revenue_leak_autopsy
+from dispute_autopsy.engine import assemble_ce3_evidence, run_revenue_leak_autopsy
 from tests.unit.test_dla_rules import SAMPLE_LEDGER, VALID_CE3_PAYLOAD
 
 

@@ -3,9 +3,9 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "dispute-leak-autopsy"
-version = "0.1.0"
-description = "Visa Compelling Evidence 3.0 (CE 3.0) / Stripe / Adyen Chargeback Evidence Assembler & Subscription Revenue-Leak Autopsy Engine."
+name = "dispute-autopsy"
+version = "0.1.1"
+description = "Stop losing winnable Visa CE 3.0 chargebacks and silent subscription revenue leaks. Assembles deterministic CE 3.0 evidence bundles and audits Stripe/Adyen ledger leakage."
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"
@@ -23,8 +23,8 @@ classifiers = [
 ]
 
 [project.scripts]
-dispute-leak-autopsy = "dispute_leak_autopsy.cli:main"
-dispute-leak-autopsy-mcp = "dispute_leak_autopsy.mcp_server:main"
+dispute-autopsy = "dispute_autopsy.cli:main"
+dispute-autopsy-mcp = "dispute_autopsy.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -46,3 +46,7 @@ strict = true
 python_version = "3.11"
 warn_return_any = true
 warn_unused_configs = true
+
+[tool.mutmut]
+paths_to_mutate = ["src/dispute_autopsy"]
+tests_dir = ["tests"]

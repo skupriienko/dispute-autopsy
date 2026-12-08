@@ -1,4 +1,4 @@
-"""CLI entrypoint for dispute-leak-autopsy."""
+"""CLI entrypoint for dispute-autopsy."""
 
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ from .license_guard import check_license_status
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="dispute-leak-autopsy",
+        prog="dispute-autopsy",
         description="Visa CE 3.0 Chargeback Assembler & Subscription Revenue-Leak Autopsy Engine",
     )
     sub = parser.add_subparsers(dest="command", required=True)
