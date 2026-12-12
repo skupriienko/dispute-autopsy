@@ -1,10 +1,10 @@
 [build-system]
-requires = ["setuptools>=68.0"]
+requires = ["setuptools>=75.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "dispute-autopsy"
-version = "0.1.1"
+version = "0.1.2"
 description = "Stop losing winnable Visa CE 3.0 chargebacks and silent subscription revenue leaks. Assembles deterministic CE 3.0 evidence bundles and audits Stripe/Adyen ledger leakage."
 readme = "README.md"
 license = "Apache-2.0"
@@ -50,3 +50,6 @@ warn_unused_configs = true
 [tool.mutmut]
 paths_to_mutate = ["src/dispute_autopsy"]
 tests_dir = ["tests"]
+
+[tool.setuptools.package-data]
+dispute_autopsy = ["py.typed"]
